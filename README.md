@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Abliterator 2026 logo" width="96"></p>
 <h1 align="center">Abliterator 2026</h1>
 <p align="center">Command line toolkit that strips refusal behaviour from local Hugging Face models with norm-preserving orthogonal projection</p>
+<p align="center"><b>Abliterator 2026 1.0.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,31 +24,32 @@ Testing lives in the same menu. Quick Test sends five default prompts with refus
 
 ## Screenshots
 
-![Abliterator command line main menu with the system info panel showing GPU, VRAM and RAM, and entries for Abliterate Model, Test Model, Compare Models, Evaluate Refusal, Export to GGUF and Settings](screenshots/abliterator_cli_menu.jpg)
+![Abliterator command line main menu with the system info panel showing GPU, VRAM and RAM, and entries for Abliterate Model, Test Model, Compare Models, Evaluate Refusal, Export to GGUF and Settings](screenshots/abliterator-2026-1.jpg)
 
 <p align="center">
   <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Menu driven CLI:** Running abliterate opens the main menu with a live system panel (GPU, VRAM, RAM) and entries for Abliterate Model, Test Model, Compare Models, Evaluate Refusal, Export to GGUF and Settings. The first run walks through a setup wizard for model folders, output directory and default precision.
-
 - **Refusal direction calculation:** Harmful and harmless prompts are passed through the model, activations are compared and the mean difference gives direction d. Prompt Filter drops the pairs the model does not refuse, so the direction is built from real refusals. Prompt count defaults to 30 pairs and the direction multiplier scales how hard the projection is applied.
-
 - **Norm-preserving orthogonal projection:** Each weight matrix loses the component aligned with d: W - (W . d) d^T. The result is then scaled back to the original Frobenius norm, which keeps activation magnitudes stable and avoids the drift that plain projection causes on some checkpoints.
-
 - **Winsorization:** For models with extreme activations, Gemma being the usual example, activations are clamped at the 99.5th percentile before the direction is computed. It is an advanced option in the configuration step and off by default.
-
 - **Null-space constraints:** Adapted from AlphaEdit, the update is projected into the null space of capability activations collected from math, coding and reasoning prompts (SVD, then P_null = I - V V^T, then delta W times P_null). The point is to leave answers on preserved prompts unchanged while refusal still goes away.
-
 - **Adaptive layer weighting:** Refusal concentrates in middle and later layers, so strength follows a Gaussian curve centered at 60 percent of depth with a spread of 20 percent of layers. Layers far from that band receive less of the projection.
-
 - **Evaluation and compare:** Evaluate Refusal reports the refusal rate on harmful prompts and the false refusal rate on harmless ones, saved as timestamped JSON into the eval folder. Compare Models puts the original and abliterated model side by side for the same prompt, and Quick Test runs five prompts with refusal detection.
-
 - **GGUF export:** Export to GGUF converts the abliterated checkpoint for llama.cpp, Ollama or LM Studio in Q4_K_M, Q5_K_M, Q8_0 or F16. Vision-language checkpoints get an mmproj file alongside the quantized model. The step calls llama.cpp tools, so their path is set once in Settings.
 
-## How it works
+## What's new in 1.0.0
+
+- **Menu driven CLI**
+- **Refusal direction calculation**
+- **Norm-preserving orthogonal projection**
+- **Winsorization**
+
+## How to install
 
 1. Install Python 3.10 or newer, open PowerShell and clone the repository: git clone https://github.com/jwest33/abliterator.git, then cd abliterator. Create an environment with python -m venv .venv and activate it with .venv\Scripts\Activate.ps1.
 2. Install the package in editable mode with pip install -e . (use pip install -e .[mistral] if you plan to convert Mistral-family tokenizers). PyTorch pulls CUDA support on its own when a compatible card is present; on CPU-only machines the install works but runs are slow.
@@ -142,6 +146,14 @@ It can cost some capability. The paper reports small drops on benchmarks, and ag
 
 </details>
 
+<details>
+<summary>Where can I download Abliterator 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Abliterator 2026 1.0.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: abliterator 2026 free download, abliterator 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -149,6 +161,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: abliterator 2026 · abliterator 2026 free download · abliterator 2026 full version · abliterator 2026 offline installer · abliterator 2026 windows 11 · abliterator 2026 windows 10 · abliterator 2026 setup · abliterator 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
