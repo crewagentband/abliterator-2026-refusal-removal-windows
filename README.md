@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Abliterator is a Python toolkit for abliteration: removing refusal behavior from a language model by editing its weights instead of prompting around it. The jwest33/abliterator repository wraps the whole workflow in an interactive command line application called abliterate. You point it at a local Hugging Face checkpoint, pick how many harmful and harmless prompt pairs to measure, and the tool computes the refusal direction and projects it out of the weight matrices. Version 1.0.0 is current, the code is open source on GitHub, and it runs on Windows with Python 3.10 or newer.
@@ -27,7 +27,7 @@ Testing lives in the same menu. Quick Test sends five default prompts with refus
 ![Abliterator command line main menu with the system info panel showing GPU, VRAM and RAM, and entries for Abliterate Model, Test Model, Compare Models, Evaluate Refusal, Export to GGUF and Settings](screenshots/abliterator-2026-1.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -159,7 +159,7 @@ Use the download button on this page — it opens the Abliterator 2026 1.0.0 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
