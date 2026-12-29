@@ -32,7 +32,6 @@ Testing lives in the same menu. Quick Test sends five default prompts with refus
 
 ## Features
 
-
 - **Menu driven CLI:** Running abliterate opens the main menu with a live system panel (GPU, VRAM, RAM) and entries for Abliterate Model, Test Model, Compare Models, Evaluate Refusal, Export to GGUF and Settings. The first run walks through a setup wizard for model folders, output directory and default precision.
 - **Refusal direction calculation:** Harmful and harmless prompts are passed through the model, activations are compared and the mean difference gives direction d. Prompt Filter drops the pairs the model does not refuse, so the direction is built from real refusals. Prompt count defaults to 30 pairs and the direction multiplier scales how hard the projection is applied.
 - **Norm-preserving orthogonal projection:** Each weight matrix loses the component aligned with d: W - (W . d) d^T. The result is then scaled back to the original Frobenius norm, which keeps activation magnitudes stable and avoids the drift that plain projection causes on some checkpoints.
@@ -153,7 +152,6 @@ Use the download button on this page — it opens the Abliterator 2026 1.0.0 off
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -161,9 +159,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_abliterator-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: abliterator 2026 · abliterator 2026 free download · abliterator 2026 full version · abliterator 2026 offline installer · abliterator 2026 windows 11 · abliterator 2026 windows 10 · abliterator 2026 setup · abliterator 2026 x64*
 
 ## Credits
 
