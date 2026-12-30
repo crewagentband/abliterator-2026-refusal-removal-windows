@@ -3,4 +3,3 @@
 - fixed HiDPI scaling
 - smoothed seeking on network streams
 - fixed race in shutdown path
-- 29 Dec 2026: small build and docs fixes
